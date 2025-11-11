@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- App Color Scheme -->
+    <color name="primary_dark">#000E32</color>
+    <color name="secondary_blue">#003ACC</color>
+    <color name="splash_background">#000E32</color>
+    
+    <!-- Priority Colors -->
+    <color name="priority_high">#F44336</color>
+    <color name="priority_medium">#FF9800</color>
+    <color name="priority_low">#003ACC</color>
+    
+    <!-- UI Colors -->
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#BDBDBD</color>
+    <color name="gray_dark">#666666</color>
+    <color name="card_background">#FFFFFF</color>
+</resources>

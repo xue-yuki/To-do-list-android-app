@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">ToDoList</string>
+    <string name="splash_tagline">Productivity &amp; Simplicity</string>
+    <string name="splash_loading">Loading...</string>
+    
+    <!-- Login -->
+    <string name="login_title">Welcome Back!</string>
+    <string name="login_subtitle">Login to continue your productivity journey</string>
+    <string name="email_hint">Email or Username</string>
+    <string name="password_hint">Password</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login_button">Login</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    
+    <!-- Register -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join us to boost your productivity</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="email_register_hint">Email</string>
+    <string name="username_hint">Username</string>
+    <string name="password_register_hint">Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="register_button">Sign Up</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="sign_in">Sign In</string>
+    
+    <!-- Validation Messages -->
+    <string name="error_empty_field">This field cannot be empty</string>
+    <string name="error_invalid_email">Invalid email format</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="login_success">Login successful!</string>
+    <string name="register_success">Registration successful!</string>
+    
+    <!-- Home Screen -->
+    <string name="greeting_morning">Good Morning!</string>
+    <string name="greeting_afternoon">Good Afternoon!</string>
+    <string name="greeting_evening">Good Evening!</string>
+    <string name="user">User</string>
+    <string name="overview_title">Overview of your\nProductivity</string>
+    <string name="your_streak">Your Streak</string>
+    <string name="all_tasks">All Tasks</string>
+    <string name="today">Today\'s</string>
+    <string name="new_task">New Task</string>
+    <string name="motivational_quote">Ayo Semangat\nKamu Pasti\nbisa !!</string>
+    
+    <!-- Days -->
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+    
+    <!-- Months -->
+    <string name="january">jan</string>
+    <string name="february">feb</string>
+    <string name="march">mar</string>
+    <string name="april">apr</string>
+    <string name="may">may</string>
+    <string name="june">jun</string>
+    <string name="july">jul</string>
+    <string name="august">aug</string>
+    <string name="september">sep</string>
+    <string name="october">oct</string>
+    <string name="november">nov</string>
+    <string name="december">dec</string>
+    
+    <!-- Task Categories -->
+    <string name="category_study">Study</string>
+    <string name="category_sport">Sport</string>
+    <string name="category_work">Work</string>
+    <string name="category_home">Home</string>
+    <string name="category_other">Other</string>
+    
+    <!-- Priority -->
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+</resources>
